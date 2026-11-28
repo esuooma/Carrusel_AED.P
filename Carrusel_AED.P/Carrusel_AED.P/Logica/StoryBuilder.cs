@@ -17,7 +17,7 @@ namespace Carrusel_AED.P.Logica
             AudioGlobal = "";
 
         }
-
+        // fase 6
         public void ConstruirHistoria(ColaConBicola<Registro> colaGuardado)
         {
             string imagenes = ""; // Conserva la última imagen decodificada

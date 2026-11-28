@@ -191,7 +191,7 @@ namespace Carrusel_AED.P
             }
         }
 
-
+        // fase 6, 
         private void button2_Click(object sender, EventArgs e)
         {
             if (builderGlobal == null || builderGlobal.BicolaPaginas.contador <= 1) return;
@@ -201,7 +201,7 @@ namespace Carrusel_AED.P
 
             MostrarImagenActual();
         }
-
+        //fase 6, mostrar imagen y texto
         private void MostrarImagenActual()
         {
             if (builderGlobal == null || builderGlobal.BicolaPaginas.contador == 0) return;
@@ -210,7 +210,7 @@ namespace Carrusel_AED.P
 
             if (pag != null)
             {
-                label1.Text = pag.Texto;
+                label1.Text = pag.Texto; //texto 
 
                 if (pag.ImagenActual == null)
                 {
@@ -219,11 +219,11 @@ namespace Carrusel_AED.P
                 }
                 else
                 {
-                    PictureBox1.Image = pag.ImagenActual;
+                    PictureBox1.Image = pag.ImagenActual; //imagen
                 }
             }
         }
-
+        //fase 6, extraer frente de la bicola (imagen)
         private void button1_Click(object sender, EventArgs e)
         {
             if (builderGlobal == null || builderGlobal.BicolaPaginas.contador <= 1) return;

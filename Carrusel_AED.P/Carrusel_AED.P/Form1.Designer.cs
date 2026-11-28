@@ -38,6 +38,7 @@
             // 
             // PictureBox1
             // 
+            PictureBox1.BackColor = Color.Transparent;
             PictureBox1.Location = new Point(239, 97);
             PictureBox1.Name = "PictureBox1";
             PictureBox1.Size = new Size(384, 284);

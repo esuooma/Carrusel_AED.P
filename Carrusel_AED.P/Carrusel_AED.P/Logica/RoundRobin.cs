@@ -29,7 +29,7 @@ namespace Carrusel_AED.P.Logica
                 vueltasSeguridad++;
                 Registro registroActual = null;
 
-                // Intentamos sacar los canales
+                //  sacar los canales
                 if (turno == 1)
                 {
                     registroActual = canal1.DesEncolar();
@@ -99,7 +99,7 @@ namespace Carrusel_AED.P.Logica
                 ColaGuardado.Encolar(pilaAux.DesApilar());
             }
         }
-
+        // fase 4
     public string ObtenerListaEliminados()
         {
             if (ColaEliminados.vacia())

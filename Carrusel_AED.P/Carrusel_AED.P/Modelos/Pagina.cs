@@ -1,6 +1,6 @@
 ﻿using System.Drawing;
 using System.IO;
-
+// fase 5
 namespace Carrusel_AED.P.Modelos
 {
     public class Pagina
