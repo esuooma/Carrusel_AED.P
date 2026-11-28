@@ -59,6 +59,10 @@ Una vez ejecutada la aplicación, se presentara una portada perteneciente a los 
 
 
 • C#
+
+
 • Windows Forms
-• .NET 1O.O
+
+
+• .NET 10.0
 
