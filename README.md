@@ -1,5 +1,22 @@
                                                         『🚗​』ARCHIVOS LEONIDAS
 
+
+
+
+
+
+─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─   
+
+
+
+                                                      
+ENLACE AL VIDEO; GOOGLE DRIVE.
+
+[https://drive.google.com/drive/home](https://drive.google.com/file/d/1u1WVCTrKYV2koA5466r5oK4ERiww-OFi/view?usp=sharing)
+
+
+
+
 ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─   
 
 Este proyecto fue realizado por alumnos de Informática de la Universidad de Oriente (UDO) como Proyecto Académico de la Asignatura, Algoritmos y Estructura de Datos III, Sección 0521, Nueva Esparta, Venezuela.
