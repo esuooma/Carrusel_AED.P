@@ -5,7 +5,7 @@
 
 
 
-─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─   
+─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  
 
 
 
@@ -16,7 +16,7 @@ https://drive.google.com/file/d/1u1WVCTrKYV2koA5466r5oK4ERiww-OFi/view?usp=shari
 
 
 
-─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─   
+─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  
 
 Este proyecto fue realizado por alumnos de Informática de la Universidad de Oriente (UDO) como Proyecto Académico de la Asignatura, Algoritmos y Estructura de Datos III, Sección 0521, Nueva Esparta, Venezuela.
 
@@ -27,7 +27,7 @@ Este proyecto fue realizado por alumnos de Informática de la Universidad de Ori
 
 📋 Descripción General
 
-─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ──  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─ 
+─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ──  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─  ─ 
 
 El sistema, denominado como Proyecto Archivos Leonidas, es una aplicación de consola desarrollada en C# acompañado con un sistema para desarrollo visual de Windows forms, permite la extracción de un archivo hackeado el cual se desplaza mediante diversas fases de procesos para liberar las imágenes, audio y texto que allí se contenían.
 
